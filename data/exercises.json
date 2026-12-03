@@ -27,8 +27,11 @@
     "Колени смотрят по направлению носков, спина ровная.",
     "Поднимитесь, сжимая ягодицы."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Bodyweight_Squat",
+   "images": [
+    "/ex/squat/0.jpg",
+    "/ex/squat/1.jpg"
+   ]
   },
   {
    "id": "sumo_squat",
@@ -85,8 +88,11 @@
     "Поднимите таз, сжимая ягодицы, до прямой линии от плеч до колен.",
     "Задержитесь на секунду и плавно опуститесь."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Butt_Lift_Bridge",
+   "images": [
+    "/ex/glute_bridge/0.jpg",
+    "/ex/glute_bridge/1.jpg"
+   ]
   },
   {
    "id": "single_leg_bridge",
@@ -111,8 +117,11 @@
     "Поднимайте таз за счёт опорной ноги, таз не перекашивается.",
     "Сделайте все повторы и смените ногу."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Single_Leg_Glute_Bridge",
+   "images": [
+    "/ex/single_leg_bridge/0.jpg",
+    "/ex/single_leg_bridge/1.jpg"
+   ]
   },
   {
    "id": "reverse_lunge",
@@ -139,8 +148,11 @@
     "Переднее колено над стопой.",
     "Оттолкнитесь передней ногой и вернитесь."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Crossover_Reverse_Lunge",
+   "images": [
+    "/ex/reverse_lunge/0.jpg",
+    "/ex/reverse_lunge/1.jpg"
+   ]
   },
   {
    "id": "side_lunge",
@@ -195,8 +207,11 @@
     "Согнутой ногой толкните пятку вверх к потолку.",
     "Не прогибайтесь в пояснице, опустите ногу медленно."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Glute_Kickback",
+   "images": [
+    "/ex/donkey_kick/0.jpg",
+    "/ex/donkey_kick/1.jpg"
+   ]
   },
   {
    "id": "fire_hydrant",
@@ -252,8 +267,11 @@
     "Поднимите верхнюю ногу вверх, носок смотрит вперёд.",
     "Опускайте медленно, не касаясь второй ноги."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Side_Leg_Raises",
+   "images": [
+    "/ex/side_leg_raise/0.jpg",
+    "/ex/side_leg_raise/1.jpg"
+   ]
   },
   {
    "id": "wall_sit",
@@ -305,8 +323,11 @@
     "Поднимитесь на носки как можно выше.",
     "Медленно опуститесь."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Standing_Calf_Raises",
+   "images": [
+    "/ex/calf_raise/0.jpg",
+    "/ex/calf_raise/1.jpg"
+   ]
   },
   {
    "id": "step_up",
@@ -335,8 +356,11 @@
     "Поднимитесь, выпрямляя опорную ногу.",
     "Опуститесь подконтрольно и повторите."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Step-up_with_Knee_Raise",
+   "images": [
+    "/ex/step_up/0.jpg",
+    "/ex/step_up/1.jpg"
+   ]
   },
   {
    "id": "jump_squat",
@@ -362,8 +386,11 @@
     "Приземляйтесь мягко на полную стопу.",
     "Сразу уходите в следующий присед."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Freehand_Jump_Squat",
+   "images": [
+    "/ex/jump_squat/0.jpg",
+    "/ex/jump_squat/1.jpg"
+   ]
   },
   {
    "id": "knee_pushup",
@@ -389,8 +416,11 @@
     "Тело прямое от головы до колен.",
     "Опуститесь грудью к полу и выжмите себя вверх."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Push-Up_Wide",
+   "images": [
+    "/ex/knee_pushup/0.jpg",
+    "/ex/knee_pushup/1.jpg"
+   ]
   },
   {
    "id": "pushup",
@@ -417,8 +447,11 @@
     "Корпус как доска, таз не провисает.",
     "Опуститесь почти до пола и выжмите вверх."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Pushups",
+   "images": [
+    "/ex/pushup/0.jpg",
+    "/ex/pushup/1.jpg"
+   ]
   },
   {
    "id": "chair_dips",
@@ -445,8 +478,11 @@
     "Сместите таз вперёд и опускайтесь, сгибая локти назад.",
     "Выпрямите руки."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Bench_Dips",
+   "images": [
+    "/ex/chair_dips/0.jpg",
+    "/ex/chair_dips/1.jpg"
+   ]
   },
   {
    "id": "superman",
@@ -471,8 +507,11 @@
     "Одновременно поднимите руки, грудь и ноги.",
     "Задержитесь на 2 секунды и опуститесь."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Superman",
+   "images": [
+    "/ex/superman/0.jpg",
+    "/ex/superman/1.jpg"
+   ]
   },
   {
    "id": "plank_shoulder_tap",
@@ -497,8 +536,11 @@
     "Поочерёдно касайтесь рукой противоположного плеча.",
     "Таз не раскачивается."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Plank",
+   "images": [
+    "/ex/plank_shoulder_tap/0.jpg",
+    "/ex/plank_shoulder_tap/1.jpg"
+   ]
   },
   {
    "id": "plank",
@@ -522,8 +564,11 @@
     "Тело прямое, живот подтянут, ягодицы напряжены.",
     "Дышите и держите."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Plank",
+   "images": [
+    "/ex/plank/0.jpg",
+    "/ex/plank/1.jpg"
+   ]
   },
   {
    "id": "side_plank",
@@ -547,8 +592,11 @@
     "Поднимите таз до прямой линии тела.",
     "Держите, затем смените сторону."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Side_Bridge",
+   "images": [
+    "/ex/side_plank/0.jpg",
+    "/ex/side_plank/1.jpg"
+   ]
   },
   {
    "id": "crunch",
@@ -572,8 +620,11 @@
     "Скругляясь, оторвите лопатки от пола.",
     "Поясница прижата, медленно вниз."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Crunches",
+   "images": [
+    "/ex/crunch/0.jpg",
+    "/ex/crunch/1.jpg"
+   ]
   },
   {
    "id": "bicycle_crunch",
@@ -597,8 +648,11 @@
     "Тянитесь локтем к противоположному колену, вторая нога выпрямляется.",
     "Чередуйте стороны."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Air_Bike",
+   "images": [
+    "/ex/bicycle_crunch/0.jpg",
+    "/ex/bicycle_crunch/1.jpg"
+   ]
   },
   {
    "id": "reverse_crunch",
@@ -622,8 +676,11 @@
     "Подтяните колени к груди, отрывая таз.",
     "Медленно вернитесь."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Reverse_Crunch",
+   "images": [
+    "/ex/reverse_crunch/0.jpg",
+    "/ex/reverse_crunch/1.jpg"
+   ]
   },
   {
    "id": "dead_bug",
@@ -647,8 +704,11 @@
     "Опустите противоположные руку и ногу к полу.",
     "Поясница всё время прижата."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Dead_Bug",
+   "images": [
+    "/ex/dead_bug/0.jpg",
+    "/ex/dead_bug/1.jpg"
+   ]
   },
   {
    "id": "leg_raise",
@@ -674,8 +734,11 @@
     "Поднимите прямые ноги до вертикали.",
     "Опускайте медленно, не отрывая поясницу."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Flat_Bench_Lying_Leg_Raise",
+   "images": [
+    "/ex/leg_raise/0.jpg",
+    "/ex/leg_raise/1.jpg"
+   ]
   },
   {
    "id": "flutter_kicks",
@@ -701,8 +764,11 @@
     "Быстро чередуйте небольшие махи ногами вверх-вниз.",
     "Поясница прижата."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Flutter_Kicks",
+   "images": [
+    "/ex/flutter_kicks/0.jpg",
+    "/ex/flutter_kicks/1.jpg"
+   ]
   },
   {
    "id": "russian_twist",
@@ -728,8 +794,11 @@
     "Поворачивайте корпус из стороны в сторону.",
     "Движение идёт от рёбер, не только руками."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Russian_Twist",
+   "images": [
+    "/ex/russian_twist/0.jpg",
+    "/ex/russian_twist/1.jpg"
+   ]
   },
   {
    "id": "bird_dog",
@@ -883,8 +952,11 @@
     "Поочерёдно подтягивайте колени к груди.",
     "Таз не поднимается."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Mountain_Climbers",
+   "images": [
+    "/ex/mountain_climbers/0.jpg",
+    "/ex/mountain_climbers/1.jpg"
+   ]
   },
   {
    "id": "skater",
@@ -963,8 +1035,11 @@
     "Вращайте скакалку кистями, локти у корпуса.",
     "Сбились — продолжайте без паузы."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Rope_Jumping",
+   "images": [
+    "/ex/jump_rope/0.jpg",
+    "/ex/jump_rope/1.jpg"
+   ]
   },
   {
    "id": "db_goblet_squat",
@@ -991,8 +1066,11 @@
     "Приседайте, отводя таз назад, локти между коленями.",
     "Поднимитесь, корпус прямой."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Goblet_Squat",
+   "images": [
+    "/ex/db_goblet_squat/0.jpg",
+    "/ex/db_goblet_squat/1.jpg"
+   ]
   },
   {
    "id": "db_rdl",
@@ -1020,8 +1098,11 @@
     "Наклоняйтесь, отводя таз назад, гантели скользят по ногам.",
     "Почувствуйте натяжение сзади бедра и вернитесь, сжимая ягодицы."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Stiff-Legged_Dumbbell_Deadlift",
+   "images": [
+    "/ex/db_rdl/0.jpg",
+    "/ex/db_rdl/1.jpg"
+   ]
   },
   {
    "id": "db_reverse_lunge",
@@ -1048,8 +1129,11 @@
     "Шаг назад и опуститесь до 90° в коленях.",
     "Вернитесь, отталкиваясь передней ногой."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Dumbbell_Rear_Lunge",
+   "images": [
+    "/ex/db_reverse_lunge/0.jpg",
+    "/ex/db_reverse_lunge/1.jpg"
+   ]
   },
   {
    "id": "db_hip_thrust",
@@ -1075,8 +1159,11 @@
     "Поднимите таз, сжимая ягодицы.",
     "Задержитесь и опуститесь."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Barbell_Glute_Bridge",
+   "images": [
+    "/ex/db_hip_thrust/0.jpg",
+    "/ex/db_hip_thrust/1.jpg"
+   ]
   },
   {
    "id": "db_sumo_squat",
@@ -1131,8 +1218,11 @@
     "Тяните гантели к поясу, сводя лопатки.",
     "Опускайте медленно."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Bent_Over_Two-Dumbbell_Row",
+   "images": [
+    "/ex/db_row/0.jpg",
+    "/ex/db_row/1.jpg"
+   ]
   },
   {
    "id": "db_shoulder_press",
@@ -1159,8 +1249,11 @@
     "Выжмите вверх, не прогибая поясницу.",
     "Опустите до уровня ушей."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Standing_Dumbbell_Press",
+   "images": [
+    "/ex/db_shoulder_press/0.jpg",
+    "/ex/db_shoulder_press/1.jpg"
+   ]
   },
   {
    "id": "db_lateral_raise",
@@ -1186,8 +1279,11 @@
     "Поднимите руки в стороны до уровня плеч.",
     "Опускайте медленно."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Side_Lateral_Raise",
+   "images": [
+    "/ex/db_lateral_raise/0.jpg",
+    "/ex/db_lateral_raise/1.jpg"
+   ]
   },
   {
    "id": "db_curl",
@@ -1213,8 +1309,11 @@
     "Согните руки, поднимая гантели к плечам.",
     "Опускайте без рывка."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Dumbbell_Bicep_Curl",
+   "images": [
+    "/ex/db_curl/0.jpg",
+    "/ex/db_curl/1.jpg"
+   ]
   },
   {
    "id": "db_hammer_curl",
@@ -1240,8 +1339,11 @@
     "Поднимите гантели к плечам.",
     "Локти не уходят вперёд."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Hammer_Curls",
+   "images": [
+    "/ex/db_hammer_curl/0.jpg",
+    "/ex/db_hammer_curl/1.jpg"
+   ]
   },
   {
    "id": "db_triceps_ext",
@@ -1267,8 +1369,11 @@
     "Опустите её за голову, сгибая локти.",
     "Выпрямите руки, локти смотрят вперёд."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Standing_Dumbbell_Triceps_Extension",
+   "images": [
+    "/ex/db_triceps_ext/0.jpg",
+    "/ex/db_triceps_ext/1.jpg"
+   ]
   },
   {
    "id": "db_floor_press",
@@ -1295,8 +1400,11 @@
     "Опустите локти до касания пола.",
     "Выжмите вверх."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Dumbbell_Floor_Press",
+   "images": [
+    "/ex/db_floor_press/0.jpg",
+    "/ex/db_floor_press/1.jpg"
+   ]
   },
   {
    "id": "db_fly",
@@ -1322,8 +1430,11 @@
     "Разведите руки в стороны по дуге.",
     "Сведите обратно, напрягая грудь."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Dumbbell_Flyes",
+   "images": [
+    "/ex/db_fly/0.jpg",
+    "/ex/db_fly/1.jpg"
+   ]
   },
   {
    "id": "db_thruster",
@@ -1351,8 +1462,11 @@
     "Вставая, выжмите гантели над головой одним движением.",
     "Опустите гантели и снова присядьте."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Kettlebell_Thruster",
+   "images": [
+    "/ex/db_thruster/0.jpg",
+    "/ex/db_thruster/1.jpg"
+   ]
   },
   {
    "id": "db_deadbug_press",
@@ -1379,8 +1493,11 @@
     "Опустите одну ногу, удерживая гантели неподвижно.",
     "Поясница прижата."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Dead_Bug",
+   "images": [
+    "/ex/db_deadbug_press/0.jpg",
+    "/ex/db_deadbug_press/1.jpg"
+   ]
   },
   {
    "id": "aw_standing_kickback",
@@ -1406,8 +1523,11 @@
     "Отведите прямую ногу назад-вверх.",
     "Поясница не прогибается."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Glute_Kickback",
+   "images": [
+    "/ex/aw_standing_kickback/0.jpg",
+    "/ex/aw_standing_kickback/1.jpg"
+   ]
   },
   {
    "id": "aw_standing_abduction",
@@ -1434,8 +1554,11 @@
     "Отведите прямую ногу в сторону.",
     "Медленно верните, не касаясь пола."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Standing_Hip_Circles",
+   "images": [
+    "/ex/aw_standing_abduction/0.jpg",
+    "/ex/aw_standing_abduction/1.jpg"
+   ]
   },
   {
    "id": "aw_lying_hip_adduction",
@@ -1488,8 +1611,11 @@
     "Шагайте в сторону, сохраняя натяжение.",
     "Сделайте шаги в обе стороны."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Monster_Walk",
+   "images": [
+    "/ex/band_lateral_walk/0.jpg",
+    "/ex/band_lateral_walk/1.jpg"
+   ]
   },
   {
    "id": "band_clamshell",
@@ -1570,8 +1696,11 @@
     "Разведите руки в стороны, сводя лопатки.",
     "Медленно верните."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Band_Pull_Apart",
+   "images": [
+    "/ex/band_pull_apart/0.jpg",
+    "/ex/band_pull_apart/1.jpg"
+   ]
   },
   {
    "id": "band_row",
@@ -1627,8 +1756,11 @@
     "Резко выпрямите таз — гиря взлетает до груди.",
     "Руки только направляют, работают ягодицы."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "One-Arm_Kettlebell_Swings",
+   "images": [
+    "/ex/kb_swing/0.jpg",
+    "/ex/kb_swing/1.jpg"
+   ]
   },
   {
    "id": "kb_goblet_squat",
@@ -1655,8 +1787,11 @@
     "Приседайте глубоко, спина прямая.",
     "Поднимитесь через пятки."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Goblet_Squat",
+   "images": [
+    "/ex/kb_goblet_squat/0.jpg",
+    "/ex/kb_goblet_squat/1.jpg"
+   ]
   },
   {
    "id": "cat_cow",
@@ -1679,8 +1814,11 @@
     "На четвереньках на вдохе прогнитесь, на выдохе округлите спину.",
     "Двигайтесь медленно вместе с дыханием."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Cat_Stretch",
+   "images": [
+    "/ex/cat_cow/0.jpg",
+    "/ex/cat_cow/1.jpg"
+   ]
   },
   {
    "id": "child_pose",
@@ -1703,8 +1841,11 @@
     "Сядьте на пятки, вытяните руки вперёд, лоб к полу.",
     "Расслабьте спину и дышите."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Childs_Pose",
+   "images": [
+    "/ex/child_pose/0.jpg",
+    "/ex/child_pose/1.jpg"
+   ]
   },
   {
    "id": "hip_flexor_stretch",
@@ -1728,8 +1869,11 @@
     "Подайте таз вперёд до натяжения спереди бедра.",
     "Смените ногу."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Kneeling_Hip_Flexor",
+   "images": [
+    "/ex/hip_flexor_stretch/0.jpg",
+    "/ex/hip_flexor_stretch/1.jpg"
+   ]
   },
   {
    "id": "hamstring_stretch",
@@ -1753,8 +1897,11 @@
     "Тянитесь грудью к колену с прямой спиной.",
     "Смените ногу."
    ],
-   "source_id": null,
-   "images": []
+   "source_id": "Hamstring_Stretch",
+   "images": [
+    "/ex/hamstring_stretch/0.jpg",
+    "/ex/hamstring_stretch/1.jpg"
+   ]
   },
   {
    "id": "glute_stretch",
