@@ -15,9 +15,9 @@ variable "domain" {
 }
 
 variable "github_repo" {
-  description = "owner/name, exactly as on GitHub"
+  description = "OIDC subject form: owner@owner-id/name@repo-id (repos created after 2026-07-15)"
   type        = string
-  default     = "Garmonovm/personal-gym"
+  default     = "Garmonovm@61151317/personal-gym@1482034487"
 }
 
 variable "create_github_oidc_provider" {
