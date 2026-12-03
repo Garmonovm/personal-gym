@@ -1,0 +1,1932 @@
+{
+ "version": 1,
+ "exercises": [
+  {
+   "id": "squat",
+   "name": "Приседания",
+   "name_en": "Bodyweight Squat",
+   "equipment": [],
+   "optional": [
+    "dumbbells"
+   ],
+   "muscles": [
+    "legs",
+    "glutes"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 15,
+   "impact": "low",
+   "knees": true,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Стопы на ширине плеч, носки чуть врозь.",
+    "Отведите таз назад и опуститесь до параллели бёдер с полом.",
+    "Колени смотрят по направлению носков, спина ровная.",
+    "Поднимитесь, сжимая ягодицы."
+   ],
+   "source_id": "Bodyweight_Squat",
+   "images": [
+    "/ex/squat/0.jpg",
+    "/ex/squat/1.jpg"
+   ]
+  },
+  {
+   "id": "sumo_squat",
+   "name": "Приседания сумо",
+   "name_en": "Plie Squat",
+   "equipment": [],
+   "optional": [
+    "dumbbells",
+    "kettlebell"
+   ],
+   "muscles": [
+    "glutes",
+    "legs"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 15,
+   "impact": "low",
+   "knees": true,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Широкая постановка стоп, носки развёрнуты наружу.",
+    "Опускайтесь вниз, разводя колени в стороны.",
+    "Корпус прямой, поднимайтесь через пятки."
+   ],
+   "source_id": null,
+   "images": []
+  },
+  {
+   "id": "glute_bridge",
+   "name": "Ягодичный мостик",
+   "name_en": "Butt Lift (Bridge)",
+   "equipment": [],
+   "optional": [
+    "dumbbells",
+    "bands"
+   ],
+   "muscles": [
+    "glutes",
+    "legs"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 15,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Лягте на спину, стопы на полу у таза.",
+    "Поднимите таз, сжимая ягодицы, до прямой линии от плеч до колен.",
+    "Задержитесь на секунду и плавно опуститесь."
+   ],
+   "source_id": "Butt_Lift_Bridge",
+   "images": [
+    "/ex/glute_bridge/0.jpg",
+    "/ex/glute_bridge/1.jpg"
+   ]
+  },
+  {
+   "id": "single_leg_bridge",
+   "name": "Мостик на одной ноге",
+   "name_en": "Single Leg Glute Bridge",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "glutes",
+    "legs"
+   ],
+   "category": "strength",
+   "level": 2,
+   "mode": "reps",
+   "default": 10,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": true,
+   "steps": [
+    "Из положения мостика выпрямите одну ногу.",
+    "Поднимайте таз за счёт опорной ноги, таз не перекашивается.",
+    "Сделайте все повторы и смените ногу."
+   ],
+   "source_id": "Single_Leg_Glute_Bridge",
+   "images": [
+    "/ex/single_leg_bridge/0.jpg",
+    "/ex/single_leg_bridge/1.jpg"
+   ]
+  },
+  {
+   "id": "reverse_lunge",
+   "name": "Выпады назад",
+   "name_en": "Bodyweight Lunge",
+   "equipment": [],
+   "optional": [
+    "dumbbells"
+   ],
+   "muscles": [
+    "legs",
+    "glutes"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 10,
+   "impact": "low",
+   "knees": true,
+   "back": false,
+   "unilateral": true,
+   "steps": [
+    "Шагните назад и опуститесь, пока оба колена не согнутся под 90°.",
+    "Переднее колено над стопой.",
+    "Оттолкнитесь передней ногой и вернитесь."
+   ],
+   "source_id": "Crossover_Reverse_Lunge",
+   "images": [
+    "/ex/reverse_lunge/0.jpg",
+    "/ex/reverse_lunge/1.jpg"
+   ]
+  },
+  {
+   "id": "side_lunge",
+   "name": "Боковые выпады",
+   "name_en": "Side Lunge",
+   "equipment": [],
+   "optional": [
+    "dumbbells"
+   ],
+   "muscles": [
+    "legs",
+    "glutes"
+   ],
+   "category": "strength",
+   "level": 2,
+   "mode": "reps",
+   "default": 10,
+   "impact": "low",
+   "knees": true,
+   "back": false,
+   "unilateral": true,
+   "steps": [
+    "Широкий шаг в сторону, таз назад, вторая нога прямая.",
+    "Вес на пятке согнутой ноги.",
+    "Оттолкнитесь и вернитесь в центр."
+   ],
+   "source_id": null,
+   "images": []
+  },
+  {
+   "id": "donkey_kick",
+   "name": "Отведение ноги назад на четвереньках",
+   "name_en": "Glute Kickback",
+   "equipment": [],
+   "optional": [
+    "ankle_weights",
+    "bands"
+   ],
+   "muscles": [
+    "glutes"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 15,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": true,
+   "steps": [
+    "Встаньте на четвереньки, спина ровная.",
+    "Согнутой ногой толкните пятку вверх к потолку.",
+    "Не прогибайтесь в пояснице, опустите ногу медленно."
+   ],
+   "source_id": "Glute_Kickback",
+   "images": [
+    "/ex/donkey_kick/0.jpg",
+    "/ex/donkey_kick/1.jpg"
+   ]
+  },
+  {
+   "id": "fire_hydrant",
+   "name": "«Пожарный гидрант»",
+   "name_en": "Fire Hydrant",
+   "equipment": [],
+   "optional": [
+    "ankle_weights",
+    "bands"
+   ],
+   "muscles": [
+    "glutes"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 15,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": true,
+   "steps": [
+    "На четвереньках отведите согнутую ногу в сторону.",
+    "Таз остаётся ровным, корпус не заваливается.",
+    "Медленно верните ногу."
+   ],
+   "source_id": null,
+   "images": []
+  },
+  {
+   "id": "side_leg_raise",
+   "name": "Махи ногой лёжа на боку",
+   "name_en": "Side Leg Raises",
+   "equipment": [],
+   "optional": [
+    "ankle_weights",
+    "bands"
+   ],
+   "muscles": [
+    "glutes",
+    "legs"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 15,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": true,
+   "steps": [
+    "Лягте на бок, ноги прямые одна на другой.",
+    "Поднимите верхнюю ногу вверх, носок смотрит вперёд.",
+    "Опускайте медленно, не касаясь второй ноги."
+   ],
+   "source_id": "Side_Leg_Raises",
+   "images": [
+    "/ex/side_leg_raise/0.jpg",
+    "/ex/side_leg_raise/1.jpg"
+   ]
+  },
+  {
+   "id": "wall_sit",
+   "name": "Стульчик у стены",
+   "name_en": "Wall Sit",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "legs",
+    "glutes"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "time",
+   "default": 30,
+   "impact": "low",
+   "knees": true,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Прижмитесь спиной к стене и опуститесь до угла 90° в коленях.",
+    "Колени над стопами, дышите ровно.",
+    "Держите положение."
+   ],
+   "source_id": null,
+   "images": []
+  },
+  {
+   "id": "calf_raise",
+   "name": "Подъёмы на носки",
+   "name_en": "Standing Calf Raises",
+   "equipment": [],
+   "optional": [
+    "dumbbells"
+   ],
+   "muscles": [
+    "legs"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 20,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Встаньте прямо, можно придерживаться за стену.",
+    "Поднимитесь на носки как можно выше.",
+    "Медленно опуститесь."
+   ],
+   "source_id": "Standing_Calf_Raises",
+   "images": [
+    "/ex/calf_raise/0.jpg",
+    "/ex/calf_raise/1.jpg"
+   ]
+  },
+  {
+   "id": "step_up",
+   "name": "Зашагивания на стул",
+   "name_en": "Step-up with Knee Raise",
+   "equipment": [
+    "chair"
+   ],
+   "optional": [
+    "dumbbells"
+   ],
+   "muscles": [
+    "legs",
+    "glutes"
+   ],
+   "category": "strength",
+   "level": 2,
+   "mode": "reps",
+   "default": 10,
+   "impact": "low",
+   "knees": true,
+   "back": false,
+   "unilateral": true,
+   "steps": [
+    "Поставьте ногу на устойчивый стул или ступеньку.",
+    "Поднимитесь, выпрямляя опорную ногу.",
+    "Опуститесь подконтрольно и повторите."
+   ],
+   "source_id": "Step-up_with_Knee_Raise",
+   "images": [
+    "/ex/step_up/0.jpg",
+    "/ex/step_up/1.jpg"
+   ]
+  },
+  {
+   "id": "jump_squat",
+   "name": "Приседания с выпрыгиванием",
+   "name_en": "Freehand Jump Squat",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "legs",
+    "glutes",
+    "cardio"
+   ],
+   "category": "cardio",
+   "level": 2,
+   "mode": "reps",
+   "default": 12,
+   "impact": "high",
+   "knees": true,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Присядьте и мощно выпрыгните вверх.",
+    "Приземляйтесь мягко на полную стопу.",
+    "Сразу уходите в следующий присед."
+   ],
+   "source_id": "Freehand_Jump_Squat",
+   "images": [
+    "/ex/jump_squat/0.jpg",
+    "/ex/jump_squat/1.jpg"
+   ]
+  },
+  {
+   "id": "knee_pushup",
+   "name": "Отжимания с колен",
+   "name_en": "Push-Up Wide",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "chest",
+    "arms",
+    "shoulders"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 10,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Упор лёжа с опорой на колени, руки чуть шире плеч.",
+    "Тело прямое от головы до колен.",
+    "Опуститесь грудью к полу и выжмите себя вверх."
+   ],
+   "source_id": "Push-Up_Wide",
+   "images": [
+    "/ex/knee_pushup/0.jpg",
+    "/ex/knee_pushup/1.jpg"
+   ]
+  },
+  {
+   "id": "pushup",
+   "name": "Отжимания",
+   "name_en": "Pushups",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "chest",
+    "arms",
+    "shoulders",
+    "core"
+   ],
+   "category": "strength",
+   "level": 2,
+   "mode": "reps",
+   "default": 10,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Упор лёжа, руки чуть шире плеч.",
+    "Корпус как доска, таз не провисает.",
+    "Опуститесь почти до пола и выжмите вверх."
+   ],
+   "source_id": "Pushups",
+   "images": [
+    "/ex/pushup/0.jpg",
+    "/ex/pushup/1.jpg"
+   ]
+  },
+  {
+   "id": "chair_dips",
+   "name": "Обратные отжимания от стула",
+   "name_en": "Bench Dips",
+   "equipment": [
+    "chair"
+   ],
+   "optional": [],
+   "muscles": [
+    "arms",
+    "shoulders"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 12,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Сядьте на край устойчивого стула, руки рядом с тазом.",
+    "Сместите таз вперёд и опускайтесь, сгибая локти назад.",
+    "Выпрямите руки."
+   ],
+   "source_id": "Bench_Dips",
+   "images": [
+    "/ex/chair_dips/0.jpg",
+    "/ex/chair_dips/1.jpg"
+   ]
+  },
+  {
+   "id": "superman",
+   "name": "«Супермен»",
+   "name_en": "Superman",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "back",
+    "glutes"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 12,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Лягте на живот, руки вытянуты вперёд.",
+    "Одновременно поднимите руки, грудь и ноги.",
+    "Задержитесь на 2 секунды и опуститесь."
+   ],
+   "source_id": "Superman",
+   "images": [
+    "/ex/superman/0.jpg",
+    "/ex/superman/1.jpg"
+   ]
+  },
+  {
+   "id": "plank_shoulder_tap",
+   "name": "Планка с касанием плеч",
+   "name_en": "Plank Shoulder Tap",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "core",
+    "shoulders"
+   ],
+   "category": "core",
+   "level": 2,
+   "mode": "reps",
+   "default": 16,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Упор на прямых руках, стопы чуть шире.",
+    "Поочерёдно касайтесь рукой противоположного плеча.",
+    "Таз не раскачивается."
+   ],
+   "source_id": "Plank",
+   "images": [
+    "/ex/plank_shoulder_tap/0.jpg",
+    "/ex/plank_shoulder_tap/1.jpg"
+   ]
+  },
+  {
+   "id": "plank",
+   "name": "Планка",
+   "name_en": "Plank",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "core"
+   ],
+   "category": "core",
+   "level": 1,
+   "mode": "time",
+   "default": 30,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Упор на предплечьях, локти под плечами.",
+    "Тело прямое, живот подтянут, ягодицы напряжены.",
+    "Дышите и держите."
+   ],
+   "source_id": "Plank",
+   "images": [
+    "/ex/plank/0.jpg",
+    "/ex/plank/1.jpg"
+   ]
+  },
+  {
+   "id": "side_plank",
+   "name": "Боковая планка",
+   "name_en": "Side Bridge",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "core"
+   ],
+   "category": "core",
+   "level": 2,
+   "mode": "time",
+   "default": 20,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": true,
+   "steps": [
+    "Лягте на бок, упор на предплечье.",
+    "Поднимите таз до прямой линии тела.",
+    "Держите, затем смените сторону."
+   ],
+   "source_id": "Side_Bridge",
+   "images": [
+    "/ex/side_plank/0.jpg",
+    "/ex/side_plank/1.jpg"
+   ]
+  },
+  {
+   "id": "crunch",
+   "name": "Скручивания",
+   "name_en": "Crunches",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "core"
+   ],
+   "category": "core",
+   "level": 1,
+   "mode": "reps",
+   "default": 15,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Лягте на спину, колени согнуты, руки у висков.",
+    "Скругляясь, оторвите лопатки от пола.",
+    "Поясница прижата, медленно вниз."
+   ],
+   "source_id": "Crunches",
+   "images": [
+    "/ex/crunch/0.jpg",
+    "/ex/crunch/1.jpg"
+   ]
+  },
+  {
+   "id": "bicycle_crunch",
+   "name": "Велосипед",
+   "name_en": "Air Bike",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "core"
+   ],
+   "category": "core",
+   "level": 2,
+   "mode": "reps",
+   "default": 20,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Лёжа на спине, плечи приподняты.",
+    "Тянитесь локтем к противоположному колену, вторая нога выпрямляется.",
+    "Чередуйте стороны."
+   ],
+   "source_id": "Air_Bike",
+   "images": [
+    "/ex/bicycle_crunch/0.jpg",
+    "/ex/bicycle_crunch/1.jpg"
+   ]
+  },
+  {
+   "id": "reverse_crunch",
+   "name": "Обратные скручивания",
+   "name_en": "Reverse Crunch",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "core"
+   ],
+   "category": "core",
+   "level": 1,
+   "mode": "reps",
+   "default": 12,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Лёжа на спине, ноги согнуты и подняты.",
+    "Подтяните колени к груди, отрывая таз.",
+    "Медленно вернитесь."
+   ],
+   "source_id": "Reverse_Crunch",
+   "images": [
+    "/ex/reverse_crunch/0.jpg",
+    "/ex/reverse_crunch/1.jpg"
+   ]
+  },
+  {
+   "id": "dead_bug",
+   "name": "«Мёртвый жук»",
+   "name_en": "Dead Bug",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "core"
+   ],
+   "category": "core",
+   "level": 1,
+   "mode": "reps",
+   "default": 12,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Лёжа на спине, руки вверх, ноги согнуты под 90°.",
+    "Опустите противоположные руку и ногу к полу.",
+    "Поясница всё время прижата."
+   ],
+   "source_id": "Dead_Bug",
+   "images": [
+    "/ex/dead_bug/0.jpg",
+    "/ex/dead_bug/1.jpg"
+   ]
+  },
+  {
+   "id": "leg_raise",
+   "name": "Подъём ног лёжа",
+   "name_en": "Flat Bench Lying Leg Raise",
+   "equipment": [],
+   "optional": [
+    "ankle_weights"
+   ],
+   "muscles": [
+    "core"
+   ],
+   "category": "core",
+   "level": 2,
+   "mode": "reps",
+   "default": 12,
+   "impact": "low",
+   "knees": false,
+   "back": true,
+   "unilateral": false,
+   "steps": [
+    "Лёжа на спине, руки вдоль тела.",
+    "Поднимите прямые ноги до вертикали.",
+    "Опускайте медленно, не отрывая поясницу."
+   ],
+   "source_id": "Flat_Bench_Lying_Leg_Raise",
+   "images": [
+    "/ex/leg_raise/0.jpg",
+    "/ex/leg_raise/1.jpg"
+   ]
+  },
+  {
+   "id": "flutter_kicks",
+   "name": "Ножницы",
+   "name_en": "Flutter Kicks",
+   "equipment": [],
+   "optional": [
+    "ankle_weights"
+   ],
+   "muscles": [
+    "core"
+   ],
+   "category": "core",
+   "level": 2,
+   "mode": "time",
+   "default": 30,
+   "impact": "low",
+   "knees": false,
+   "back": true,
+   "unilateral": false,
+   "steps": [
+    "Лёжа на спине, ноги прямые чуть над полом.",
+    "Быстро чередуйте небольшие махи ногами вверх-вниз.",
+    "Поясница прижата."
+   ],
+   "source_id": "Flutter_Kicks",
+   "images": [
+    "/ex/flutter_kicks/0.jpg",
+    "/ex/flutter_kicks/1.jpg"
+   ]
+  },
+  {
+   "id": "russian_twist",
+   "name": "Русские скручивания",
+   "name_en": "Russian Twist",
+   "equipment": [],
+   "optional": [
+    "dumbbells"
+   ],
+   "muscles": [
+    "core"
+   ],
+   "category": "core",
+   "level": 2,
+   "mode": "reps",
+   "default": 20,
+   "impact": "low",
+   "knees": false,
+   "back": true,
+   "unilateral": false,
+   "steps": [
+    "Сядьте, отклонитесь назад, стопы на полу или на весу.",
+    "Поворачивайте корпус из стороны в сторону.",
+    "Движение идёт от рёбер, не только руками."
+   ],
+   "source_id": "Russian_Twist",
+   "images": [
+    "/ex/russian_twist/0.jpg",
+    "/ex/russian_twist/1.jpg"
+   ]
+  },
+  {
+   "id": "bird_dog",
+   "name": "«Птица-собака»",
+   "name_en": "Bird Dog",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "core",
+    "back",
+    "glutes"
+   ],
+   "category": "core",
+   "level": 1,
+   "mode": "reps",
+   "default": 12,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "На четвереньках вытяните противоположные руку и ногу.",
+    "Задержитесь на 2 секунды, корпус неподвижен.",
+    "Смените сторону."
+   ],
+   "source_id": null,
+   "images": []
+  },
+  {
+   "id": "march",
+   "name": "Марш на месте",
+   "name_en": "Marching in place",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "cardio"
+   ],
+   "category": "cardio",
+   "level": 1,
+   "mode": "time",
+   "default": 60,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Шагайте на месте, высоко поднимая колени.",
+    "Работайте руками.",
+    "Хороший вариант для разминки."
+   ],
+   "source_id": null,
+   "images": []
+  },
+  {
+   "id": "step_jacks",
+   "name": "Шаги в стороны с руками",
+   "name_en": "Step Jacks",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "cardio",
+    "full_body"
+   ],
+   "category": "cardio",
+   "level": 1,
+   "mode": "time",
+   "default": 40,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Шаг в сторону с подъёмом рук над головой.",
+    "Вернитесь и шагните в другую сторону.",
+    "Без прыжков — щадит колени."
+   ],
+   "source_id": null,
+   "images": []
+  },
+  {
+   "id": "jumping_jacks",
+   "name": "Прыжки «звёздочка»",
+   "name_en": "Jumping Jacks",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "cardio",
+    "full_body"
+   ],
+   "category": "cardio",
+   "level": 1,
+   "mode": "time",
+   "default": 40,
+   "impact": "high",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Прыжком разведите ноги и поднимите руки.",
+    "Прыжком вернитесь.",
+    "Приземляйтесь мягко."
+   ],
+   "source_id": null,
+   "images": []
+  },
+  {
+   "id": "high_knees",
+   "name": "Бег с высоким подниманием колен",
+   "name_en": "High Knees",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "cardio"
+   ],
+   "category": "cardio",
+   "level": 2,
+   "mode": "time",
+   "default": 30,
+   "impact": "high",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Бегите на месте, поднимая колени до уровня таза.",
+    "Активно работайте руками.",
+    "Держите темп."
+   ],
+   "source_id": null,
+   "images": []
+  },
+  {
+   "id": "mountain_climbers",
+   "name": "Скалолаз",
+   "name_en": "Mountain Climbers",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "cardio",
+    "core"
+   ],
+   "category": "cardio",
+   "level": 2,
+   "mode": "time",
+   "default": 30,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Упор лёжа на прямых руках.",
+    "Поочерёдно подтягивайте колени к груди.",
+    "Таз не поднимается."
+   ],
+   "source_id": "Mountain_Climbers",
+   "images": [
+    "/ex/mountain_climbers/0.jpg",
+    "/ex/mountain_climbers/1.jpg"
+   ]
+  },
+  {
+   "id": "skater",
+   "name": "Конькобежец",
+   "name_en": "Skater",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "cardio",
+    "legs",
+    "glutes"
+   ],
+   "category": "cardio",
+   "level": 2,
+   "mode": "time",
+   "default": 30,
+   "impact": "high",
+   "knees": true,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Прыжок в сторону на одну ногу, вторая уходит назад.",
+    "Касание пола рукой по желанию.",
+    "Прыжок в другую сторону."
+   ],
+   "source_id": null,
+   "images": []
+  },
+  {
+   "id": "burpee",
+   "name": "Бёрпи",
+   "name_en": "Burpee",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "cardio",
+    "full_body"
+   ],
+   "category": "cardio",
+   "level": 3,
+   "mode": "reps",
+   "default": 10,
+   "impact": "high",
+   "knees": true,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Присед, руки на пол, прыжком в планку.",
+    "Прыжком верните ноги к рукам.",
+    "Выпрыгните вверх с хлопком."
+   ],
+   "source_id": null,
+   "images": []
+  },
+  {
+   "id": "jump_rope",
+   "name": "Скакалка",
+   "name_en": "Rope Jumping",
+   "equipment": [
+    "jump_rope"
+   ],
+   "optional": [],
+   "muscles": [
+    "cardio"
+   ],
+   "category": "cardio",
+   "level": 1,
+   "mode": "time",
+   "default": 60,
+   "impact": "high",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Прыгайте на носках невысоко.",
+    "Вращайте скакалку кистями, локти у корпуса.",
+    "Сбились — продолжайте без паузы."
+   ],
+   "source_id": "Rope_Jumping",
+   "images": [
+    "/ex/jump_rope/0.jpg",
+    "/ex/jump_rope/1.jpg"
+   ]
+  },
+  {
+   "id": "db_goblet_squat",
+   "name": "Гоблет-приседания",
+   "name_en": "Goblet Squat",
+   "equipment": [
+    "dumbbells"
+   ],
+   "optional": [],
+   "muscles": [
+    "legs",
+    "glutes"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 12,
+   "impact": "low",
+   "knees": true,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Держите гантель вертикально у груди.",
+    "Приседайте, отводя таз назад, локти между коленями.",
+    "Поднимитесь, корпус прямой."
+   ],
+   "source_id": "Goblet_Squat",
+   "images": [
+    "/ex/db_goblet_squat/0.jpg",
+    "/ex/db_goblet_squat/1.jpg"
+   ]
+  },
+  {
+   "id": "db_rdl",
+   "name": "Румынская тяга с гантелями",
+   "name_en": "Stiff-Legged Dumbbell Deadlift",
+   "equipment": [
+    "dumbbells"
+   ],
+   "optional": [],
+   "muscles": [
+    "glutes",
+    "legs",
+    "back"
+   ],
+   "category": "strength",
+   "level": 2,
+   "mode": "reps",
+   "default": 12,
+   "impact": "low",
+   "knees": false,
+   "back": true,
+   "unilateral": false,
+   "steps": [
+    "Гантели перед бёдрами, колени слегка согнуты.",
+    "Наклоняйтесь, отводя таз назад, гантели скользят по ногам.",
+    "Почувствуйте натяжение сзади бедра и вернитесь, сжимая ягодицы."
+   ],
+   "source_id": "Stiff-Legged_Dumbbell_Deadlift",
+   "images": [
+    "/ex/db_rdl/0.jpg",
+    "/ex/db_rdl/1.jpg"
+   ]
+  },
+  {
+   "id": "db_reverse_lunge",
+   "name": "Выпады назад с гантелями",
+   "name_en": "Dumbbell Rear Lunge",
+   "equipment": [
+    "dumbbells"
+   ],
+   "optional": [],
+   "muscles": [
+    "legs",
+    "glutes"
+   ],
+   "category": "strength",
+   "level": 2,
+   "mode": "reps",
+   "default": 10,
+   "impact": "low",
+   "knees": true,
+   "back": false,
+   "unilateral": true,
+   "steps": [
+    "Гантели в опущенных руках.",
+    "Шаг назад и опуститесь до 90° в коленях.",
+    "Вернитесь, отталкиваясь передней ногой."
+   ],
+   "source_id": "Dumbbell_Rear_Lunge",
+   "images": [
+    "/ex/db_reverse_lunge/0.jpg",
+    "/ex/db_reverse_lunge/1.jpg"
+   ]
+  },
+  {
+   "id": "db_hip_thrust",
+   "name": "Ягодичный мост с гантелью",
+   "name_en": "Barbell Glute Bridge",
+   "equipment": [
+    "dumbbells"
+   ],
+   "optional": [],
+   "muscles": [
+    "glutes"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 15,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Лёжа на спине, гантель на тазу, придерживайте руками.",
+    "Поднимите таз, сжимая ягодицы.",
+    "Задержитесь и опуститесь."
+   ],
+   "source_id": "Barbell_Glute_Bridge",
+   "images": [
+    "/ex/db_hip_thrust/0.jpg",
+    "/ex/db_hip_thrust/1.jpg"
+   ]
+  },
+  {
+   "id": "db_sumo_squat",
+   "name": "Сумо-приседания с гантелью",
+   "name_en": "Dumbbell Plie Squat",
+   "equipment": [
+    "dumbbells"
+   ],
+   "optional": [],
+   "muscles": [
+    "glutes",
+    "legs"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 15,
+   "impact": "low",
+   "knees": true,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Широкая стойка, гантель в опущенных руках между ног.",
+    "Приседайте, разводя колени.",
+    "Поднимитесь через пятки."
+   ],
+   "source_id": null,
+   "images": []
+  },
+  {
+   "id": "db_row",
+   "name": "Тяга гантелей в наклоне",
+   "name_en": "Bent Over Two-Dumbbell Row",
+   "equipment": [
+    "dumbbells"
+   ],
+   "optional": [],
+   "muscles": [
+    "back",
+    "arms"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 12,
+   "impact": "low",
+   "knees": false,
+   "back": true,
+   "unilateral": false,
+   "steps": [
+    "Наклон вперёд с прямой спиной, колени чуть согнуты.",
+    "Тяните гантели к поясу, сводя лопатки.",
+    "Опускайте медленно."
+   ],
+   "source_id": "Bent_Over_Two-Dumbbell_Row",
+   "images": [
+    "/ex/db_row/0.jpg",
+    "/ex/db_row/1.jpg"
+   ]
+  },
+  {
+   "id": "db_shoulder_press",
+   "name": "Жим гантелей стоя",
+   "name_en": "Standing Dumbbell Press",
+   "equipment": [
+    "dumbbells"
+   ],
+   "optional": [],
+   "muscles": [
+    "shoulders",
+    "arms"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 12,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Гантели у плеч, ладони вперёд.",
+    "Выжмите вверх, не прогибая поясницу.",
+    "Опустите до уровня ушей."
+   ],
+   "source_id": "Standing_Dumbbell_Press",
+   "images": [
+    "/ex/db_shoulder_press/0.jpg",
+    "/ex/db_shoulder_press/1.jpg"
+   ]
+  },
+  {
+   "id": "db_lateral_raise",
+   "name": "Разведение гантелей в стороны",
+   "name_en": "Side Lateral Raise",
+   "equipment": [
+    "dumbbells"
+   ],
+   "optional": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 12,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Гантели вдоль тела, локти чуть согнуты.",
+    "Поднимите руки в стороны до уровня плеч.",
+    "Опускайте медленно."
+   ],
+   "source_id": "Side_Lateral_Raise",
+   "images": [
+    "/ex/db_lateral_raise/0.jpg",
+    "/ex/db_lateral_raise/1.jpg"
+   ]
+  },
+  {
+   "id": "db_curl",
+   "name": "Сгибания рук на бицепс",
+   "name_en": "Dumbbell Bicep Curl",
+   "equipment": [
+    "dumbbells"
+   ],
+   "optional": [],
+   "muscles": [
+    "arms"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 12,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Локти прижаты к корпусу.",
+    "Согните руки, поднимая гантели к плечам.",
+    "Опускайте без рывка."
+   ],
+   "source_id": "Dumbbell_Bicep_Curl",
+   "images": [
+    "/ex/db_curl/0.jpg",
+    "/ex/db_curl/1.jpg"
+   ]
+  },
+  {
+   "id": "db_hammer_curl",
+   "name": "Сгибания «молот»",
+   "name_en": "Hammer Curls",
+   "equipment": [
+    "dumbbells"
+   ],
+   "optional": [],
+   "muscles": [
+    "arms"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 12,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Ладони смотрят друг на друга.",
+    "Поднимите гантели к плечам.",
+    "Локти не уходят вперёд."
+   ],
+   "source_id": "Hammer_Curls",
+   "images": [
+    "/ex/db_hammer_curl/0.jpg",
+    "/ex/db_hammer_curl/1.jpg"
+   ]
+  },
+  {
+   "id": "db_triceps_ext",
+   "name": "Разгибание руки из-за головы",
+   "name_en": "Standing Dumbbell Triceps Extension",
+   "equipment": [
+    "dumbbells"
+   ],
+   "optional": [],
+   "muscles": [
+    "arms"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 12,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Гантель двумя руками над головой.",
+    "Опустите её за голову, сгибая локти.",
+    "Выпрямите руки, локти смотрят вперёд."
+   ],
+   "source_id": "Standing_Dumbbell_Triceps_Extension",
+   "images": [
+    "/ex/db_triceps_ext/0.jpg",
+    "/ex/db_triceps_ext/1.jpg"
+   ]
+  },
+  {
+   "id": "db_floor_press",
+   "name": "Жим гантелей лёжа на полу",
+   "name_en": "Dumbbell Floor Press",
+   "equipment": [
+    "dumbbells"
+   ],
+   "optional": [],
+   "muscles": [
+    "chest",
+    "arms"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 12,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Лёжа на спине, гантели над грудью.",
+    "Опустите локти до касания пола.",
+    "Выжмите вверх."
+   ],
+   "source_id": "Dumbbell_Floor_Press",
+   "images": [
+    "/ex/db_floor_press/0.jpg",
+    "/ex/db_floor_press/1.jpg"
+   ]
+  },
+  {
+   "id": "db_fly",
+   "name": "Разведение гантелей лёжа",
+   "name_en": "Dumbbell Flyes",
+   "equipment": [
+    "dumbbells"
+   ],
+   "optional": [],
+   "muscles": [
+    "chest"
+   ],
+   "category": "strength",
+   "level": 2,
+   "mode": "reps",
+   "default": 12,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Лёжа, гантели над грудью, локти чуть согнуты.",
+    "Разведите руки в стороны по дуге.",
+    "Сведите обратно, напрягая грудь."
+   ],
+   "source_id": "Dumbbell_Flyes",
+   "images": [
+    "/ex/db_fly/0.jpg",
+    "/ex/db_fly/1.jpg"
+   ]
+  },
+  {
+   "id": "db_thruster",
+   "name": "Трастер с гантелями",
+   "name_en": "Dumbbell Squat To Shoulder Press",
+   "equipment": [
+    "dumbbells"
+   ],
+   "optional": [],
+   "muscles": [
+    "full_body",
+    "legs",
+    "shoulders"
+   ],
+   "category": "strength",
+   "level": 2,
+   "mode": "reps",
+   "default": 10,
+   "impact": "low",
+   "knees": true,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Гантели у плеч, присядьте.",
+    "Вставая, выжмите гантели над головой одним движением.",
+    "Опустите гантели и снова присядьте."
+   ],
+   "source_id": "Kettlebell_Thruster",
+   "images": [
+    "/ex/db_thruster/0.jpg",
+    "/ex/db_thruster/1.jpg"
+   ]
+  },
+  {
+   "id": "db_deadbug_press",
+   "name": "Жим гантелей в «мёртвом жуке»",
+   "name_en": "Dumbbell Dead Bug",
+   "equipment": [
+    "dumbbells"
+   ],
+   "optional": [],
+   "muscles": [
+    "core",
+    "chest"
+   ],
+   "category": "core",
+   "level": 2,
+   "mode": "reps",
+   "default": 10,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Лёжа, гантели над грудью, ноги под 90°.",
+    "Опустите одну ногу, удерживая гантели неподвижно.",
+    "Поясница прижата."
+   ],
+   "source_id": "Dead_Bug",
+   "images": [
+    "/ex/db_deadbug_press/0.jpg",
+    "/ex/db_deadbug_press/1.jpg"
+   ]
+  },
+  {
+   "id": "aw_standing_kickback",
+   "name": "Отведение ноги назад стоя с утяжелителем",
+   "name_en": "Standing Glute Kickback",
+   "equipment": [
+    "ankle_weights"
+   ],
+   "optional": [],
+   "muscles": [
+    "glutes"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 15,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": true,
+   "steps": [
+    "Держитесь за опору, корпус слегка наклонён.",
+    "Отведите прямую ногу назад-вверх.",
+    "Поясница не прогибается."
+   ],
+   "source_id": "Glute_Kickback",
+   "images": [
+    "/ex/aw_standing_kickback/0.jpg",
+    "/ex/aw_standing_kickback/1.jpg"
+   ]
+  },
+  {
+   "id": "aw_standing_abduction",
+   "name": "Отведение ноги в сторону стоя",
+   "name_en": "Standing Hip Abduction",
+   "equipment": [
+    "ankle_weights"
+   ],
+   "optional": [],
+   "muscles": [
+    "glutes",
+    "legs"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 15,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": true,
+   "steps": [
+    "Держитесь за опору.",
+    "Отведите прямую ногу в сторону.",
+    "Медленно верните, не касаясь пола."
+   ],
+   "source_id": "Standing_Hip_Circles",
+   "images": [
+    "/ex/aw_standing_abduction/0.jpg",
+    "/ex/aw_standing_abduction/1.jpg"
+   ]
+  },
+  {
+   "id": "aw_lying_hip_adduction",
+   "name": "Приведение ноги лёжа на боку",
+   "name_en": "Side Lying Hip Adduction",
+   "equipment": [
+    "ankle_weights"
+   ],
+   "optional": [],
+   "muscles": [
+    "legs"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 15,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": true,
+   "steps": [
+    "Лягте на бок, верхнюю ногу поставьте перед собой.",
+    "Поднимайте нижнюю прямую ногу.",
+    "Опускайте медленно."
+   ],
+   "source_id": null,
+   "images": []
+  },
+  {
+   "id": "band_lateral_walk",
+   "name": "Шаги в сторону с резинкой",
+   "name_en": "Monster Walk",
+   "equipment": [
+    "bands"
+   ],
+   "optional": [],
+   "muscles": [
+    "glutes"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 16,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Резинка над коленями или на лодыжках, полуприсед.",
+    "Шагайте в сторону, сохраняя натяжение.",
+    "Сделайте шаги в обе стороны."
+   ],
+   "source_id": "Monster_Walk",
+   "images": [
+    "/ex/band_lateral_walk/0.jpg",
+    "/ex/band_lateral_walk/1.jpg"
+   ]
+  },
+  {
+   "id": "band_clamshell",
+   "name": "«Ракушка» с резинкой",
+   "name_en": "Clam",
+   "equipment": [
+    "bands"
+   ],
+   "optional": [],
+   "muscles": [
+    "glutes"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 15,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": true,
+   "steps": [
+    "Лёжа на боку, колени согнуты, резинка над коленями.",
+    "Раскройте верхнее колено, стопы вместе.",
+    "Медленно закройте."
+   ],
+   "source_id": null,
+   "images": []
+  },
+  {
+   "id": "band_bridge_abduction",
+   "name": "Мостик с разведением коленей",
+   "name_en": "Glute Bridge Abduction",
+   "equipment": [
+    "bands"
+   ],
+   "optional": [],
+   "muscles": [
+    "glutes"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 15,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Резинка над коленями, положение мостика.",
+    "Поднимите таз и разведите колени в стороны.",
+    "Сведите колени и опуститесь."
+   ],
+   "source_id": null,
+   "images": []
+  },
+  {
+   "id": "band_pull_apart",
+   "name": "Разведение резинки перед грудью",
+   "name_en": "Band Pull Apart",
+   "equipment": [
+    "bands"
+   ],
+   "optional": [],
+   "muscles": [
+    "back",
+    "shoulders"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 15,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Резинка в прямых руках перед грудью.",
+    "Разведите руки в стороны, сводя лопатки.",
+    "Медленно верните."
+   ],
+   "source_id": "Band_Pull_Apart",
+   "images": [
+    "/ex/band_pull_apart/0.jpg",
+    "/ex/band_pull_apart/1.jpg"
+   ]
+  },
+  {
+   "id": "band_row",
+   "name": "Тяга резинки сидя",
+   "name_en": "Seated Band Row",
+   "equipment": [
+    "bands"
+   ],
+   "optional": [],
+   "muscles": [
+    "back",
+    "arms"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 15,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Сидя, резинка за стопами.",
+    "Тяните концы к поясу, сводя лопатки.",
+    "Спина прямая."
+   ],
+   "source_id": null,
+   "images": []
+  },
+  {
+   "id": "kb_swing",
+   "name": "Махи гирей",
+   "name_en": "One-Arm Kettlebell Swings",
+   "equipment": [
+    "kettlebell"
+   ],
+   "optional": [],
+   "muscles": [
+    "glutes",
+    "legs",
+    "full_body"
+   ],
+   "category": "strength",
+   "level": 2,
+   "mode": "reps",
+   "default": 15,
+   "impact": "low",
+   "knees": false,
+   "back": true,
+   "unilateral": false,
+   "steps": [
+    "Гиря между ног, наклон с прямой спиной.",
+    "Резко выпрямите таз — гиря взлетает до груди.",
+    "Руки только направляют, работают ягодицы."
+   ],
+   "source_id": "One-Arm_Kettlebell_Swings",
+   "images": [
+    "/ex/kb_swing/0.jpg",
+    "/ex/kb_swing/1.jpg"
+   ]
+  },
+  {
+   "id": "kb_goblet_squat",
+   "name": "Гоблет-приседания с гирей",
+   "name_en": "Kettlebell Goblet Squat",
+   "equipment": [
+    "kettlebell"
+   ],
+   "optional": [],
+   "muscles": [
+    "legs",
+    "glutes"
+   ],
+   "category": "strength",
+   "level": 1,
+   "mode": "reps",
+   "default": 12,
+   "impact": "low",
+   "knees": true,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Держите гирю за рукоять у груди.",
+    "Приседайте глубоко, спина прямая.",
+    "Поднимитесь через пятки."
+   ],
+   "source_id": "Goblet_Squat",
+   "images": [
+    "/ex/kb_goblet_squat/0.jpg",
+    "/ex/kb_goblet_squat/1.jpg"
+   ]
+  },
+  {
+   "id": "cat_cow",
+   "name": "«Кошка-корова»",
+   "name_en": "Cat Stretch",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "back"
+   ],
+   "category": "mobility",
+   "level": 1,
+   "mode": "time",
+   "default": 40,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "На четвереньках на вдохе прогнитесь, на выдохе округлите спину.",
+    "Двигайтесь медленно вместе с дыханием."
+   ],
+   "source_id": "Cat_Stretch",
+   "images": [
+    "/ex/cat_cow/0.jpg",
+    "/ex/cat_cow/1.jpg"
+   ]
+  },
+  {
+   "id": "child_pose",
+   "name": "Поза ребёнка",
+   "name_en": "Child's Pose",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "back"
+   ],
+   "category": "mobility",
+   "level": 1,
+   "mode": "time",
+   "default": 40,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": false,
+   "steps": [
+    "Сядьте на пятки, вытяните руки вперёд, лоб к полу.",
+    "Расслабьте спину и дышите."
+   ],
+   "source_id": "Childs_Pose",
+   "images": [
+    "/ex/child_pose/0.jpg",
+    "/ex/child_pose/1.jpg"
+   ]
+  },
+  {
+   "id": "hip_flexor_stretch",
+   "name": "Растяжка передней поверхности бедра",
+   "name_en": "Kneeling Hip Flexor",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "legs"
+   ],
+   "category": "mobility",
+   "level": 1,
+   "mode": "time",
+   "default": 30,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": true,
+   "steps": [
+    "Выпад с опорой на колено.",
+    "Подайте таз вперёд до натяжения спереди бедра.",
+    "Смените ногу."
+   ],
+   "source_id": "Kneeling_Hip_Flexor",
+   "images": [
+    "/ex/hip_flexor_stretch/0.jpg",
+    "/ex/hip_flexor_stretch/1.jpg"
+   ]
+  },
+  {
+   "id": "hamstring_stretch",
+   "name": "Растяжка задней поверхности бедра",
+   "name_en": "Hamstring Stretch",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "legs"
+   ],
+   "category": "mobility",
+   "level": 1,
+   "mode": "time",
+   "default": 30,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": true,
+   "steps": [
+    "Сидя, одна нога прямая.",
+    "Тянитесь грудью к колену с прямой спиной.",
+    "Смените ногу."
+   ],
+   "source_id": "Hamstring_Stretch",
+   "images": [
+    "/ex/hamstring_stretch/0.jpg",
+    "/ex/hamstring_stretch/1.jpg"
+   ]
+  },
+  {
+   "id": "glute_stretch",
+   "name": "Растяжка ягодиц лёжа",
+   "name_en": "Piriformis Stretch",
+   "equipment": [],
+   "optional": [],
+   "muscles": [
+    "glutes"
+   ],
+   "category": "mobility",
+   "level": 1,
+   "mode": "time",
+   "default": 30,
+   "impact": "low",
+   "knees": false,
+   "back": false,
+   "unilateral": true,
+   "steps": [
+    "Лёжа на спине, положите лодыжку на колено другой ноги.",
+    "Подтяните ноги к груди.",
+    "Смените сторону."
+   ],
+   "source_id": null,
+   "images": []
+  }
+ ]
+}
