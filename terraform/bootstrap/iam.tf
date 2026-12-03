@@ -1,5 +1,19 @@
-# One deploy role. It can only be assumed by a workflow job running in the GitHub environment
-# "production" of this repository (main branch + your approval). PR checks get no AWS access at all.
+# --- GitHub OIDC -----------------------------------------------------------------
+resource "aws_iam_openid_connect_provider" "github" {
+  count           = var.create_github_oidc_provider ? 1 : 0
+  url             = "https://token.actions.githubusercontent.com"
+  client_id_list  = ["sts.amazonaws.com"]
+  thumbprint_list = ["6938fd4d98bab03faadb97b34396831e3780aea1", "1c58a3a8518e8759bf075b76b750d4f2df264fcd"]
+}
+
+data "aws_iam_openid_connect_provider" "github" {
+  count = var.create_github_oidc_provider ? 0 : 1
+  url   = "https://token.actions.githubusercontent.com"
+}
+
+locals {
+  oidc_arn = var.create_github_oidc_provider ? aws_iam_openid_connect_provider.github[0].arn : data.aws_iam_openid_connect_provider.github[0].arn
+}
 
 resource "aws_iam_role" "deploy" {
   name                 = "${var.project}-gh-deploy"
@@ -20,8 +34,6 @@ resource "aws_iam_role" "deploy" {
   })
 }
 
-# Every role the deploy role creates (Lambda roles) must carry this boundary,
-# so CI can never mint a role stronger than what the app needs.
 resource "aws_iam_policy" "boundary" {
   name = "${var.project}-boundary"
   policy = jsonencode({
