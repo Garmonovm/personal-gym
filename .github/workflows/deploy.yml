@@ -1,0 +1,82 @@
+# Deploy on main. The job runs in the "production" environment (main only + your approval),
+# which is the only place the AWS deploy role trusts (OIDC sub = repo:<repo>:environment:production).
+name: deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      AWS_REGION: eu-central-1
+      TF_IN_AUTOMATION: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: tests
+        run: |
+          pip install pytest
+          python scripts/validate_catalog.py
+          pytest -q backend/tests
+
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: hide account id in public logs
+        run: echo "::add-mask::$(aws sts get-caller-identity --query Account --output text)"
+
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "~1.10"
+          terraform_wrapper: false
+
+      - name: terraform apply
+        working-directory: terraform/app
+        run: |
+          terraform init -input=false -backend-config="bucket=${{ vars.TF_STATE_BUCKET }}"
+          terraform apply -input=false -auto-approve -no-color
+          terraform output -json > /tmp/tf.json
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: build frontend
+        working-directory: frontend
+        run: |
+          python3 - <<'EOF'
+          import json
+          o = {k: v["value"] for k, v in json.load(open("/tmp/tf.json")).items()}
+          json.dump({"apiUrl": o["api_url"], "cognitoDomain": o["cognito_domain"], "clientId": o["cognito_client_id"]},
+                    open("public/config.json", "w"))
+          EOF
+          if [ -f package-lock.json ]; then npm ci; else npm install --no-audit --no-fund; fi
+          npm run build
+
+      - name: upload site
+        run: |
+          BUCKET=$(jq -r .site_bucket.value /tmp/tf.json)
+          DIST=$(jq -r .distribution_id.value /tmp/tf.json)
+          aws s3 sync frontend/dist/assets "s3://$BUCKET/assets" --cache-control "public,max-age=31536000,immutable"
+          aws s3 sync frontend/dist "s3://$BUCKET" --delete --exclude "assets/*" --cache-control "no-cache"
+          aws cloudfront create-invalidation --distribution-id "$DIST" --paths "/*" > /dev/null
+          echo "Deployed: $(jq -r .site_url.value /tmp/tf.json)"
