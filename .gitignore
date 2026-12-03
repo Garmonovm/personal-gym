@@ -1,0 +1,35 @@
+# Secrets and private values: emails, Google OAuth
+*.tfvars
+!*.tfvars.example
+.env
+.env.*
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfplan
+.terraform.lock.hcl.bak
+
+# Build
+node_modules/
+frontend/dist/
+frontend/public/config.json
+build/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+backend/.devdata.json
+backend/.devuploads/
+frontend/public/exercises.json
